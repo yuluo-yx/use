@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"],
+      "env": {}
+    },
+    "postgres-ops-qa": {
+      "type": "stdio",
+      "command": "zsh",
+      "args": ["-c", "exec \"$HOME/.config/zsh/postgres-mcp.zsh\" qa"],
+      "env": {}
+    },
+    "postgres-ops-prod": {
+      "type": "stdio",
+      "command": "zsh",
+      "args": ["-c", "exec \"$HOME/.config/zsh/postgres-mcp.zsh\" prod"],
+      "env": {}
+    }
+  }
+}
