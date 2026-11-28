@@ -6,17 +6,13 @@
       "args": ["-y", "@playwright/mcp@latest"],
       "env": {}
     },
-    "postgres-ops-qa": {
+    "postgres": {
       "type": "stdio",
-      "command": "zsh",
-      "args": ["-c", "exec \"$HOME/.config/zsh/postgres-mcp.zsh\" qa"],
-      "env": {}
-    },
-    "postgres-ops-prod": {
-      "type": "stdio",
-      "command": "zsh",
-      "args": ["-c", "exec \"$HOME/.config/zsh/postgres-mcp.zsh\" prod"],
-      "env": {}
+      "command": "postgres-mcp",
+      "args": ["--access-mode", "restricted"],
+      "env": {
+        "DATABASE_URI": "postgresql://<username>:<password>@<host>:5432/<database>"
+      }
     }
   }
 }
