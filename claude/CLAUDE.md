@@ -45,7 +45,7 @@
 
 ## API 文档
 
-- 新建或修改 API 文档时，每个 API 单独使用 [工程模板](references/agents-engineering-templates.md) 中「7.7 API 文档模板」的结构：接口名称、`1. API URI`、`2. API Request`、`3. API Response`。
+- 新建或修改 API 文档时，每个 API 单独使用 [工程模板](references/agents-engineering-templates.md) 中「API 文档模板」的结构：接口名称、`1. API URI`、`2. API Request`、`3. API Response`。
 - 请求和响应参数表的列名、顺序固定为 `name | type | desc | example`。参数位置、必填性、默认值、范围、单位及约束写入 `desc`；不擅自增删表格列或合并多个 API 的说明。
 - 文档以实际接口契约和验证结果为准；方法、路径、字段名、类型、HTTP 状态码和错误码保持准确。正文与说明使用中文，固定英文标题、表头、代码和机器可读字面量保持原样。示例仅使用虚构或脱敏数据，不包含真实凭据；未知信息明确标注待确认，不补造。
 

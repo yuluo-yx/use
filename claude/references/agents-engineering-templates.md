@@ -2,17 +2,21 @@
 
 仅在对应交付需要模板时读取其小节。示例数值为演示，不覆盖用户或项目的验收要求。
 
-## 7. 模板与清单
-### 7.1 证据表（CSV 头）
-```
+## 1. 证据表（CSV 头）
+
+```csv
 id,type,source,title,version,publish_date,access_date,link,applies_to
 ```
-### 7.2 技术选型对比矩阵（CSV 头）
-```
+
+## 2. 技术选型对比矩阵（CSV 头）
+
+```csv
 option,version,maturity,community_health,performance,security,maintainability,learning_cost,ecosystem,compatibility,cost,risk,score,notes,evidences
 ```
-### 7.3 性能基准配置（YAML 示例）
-```
+
+## 3. 性能基准配置（YAML 示例）
+
+```yaml
 target: service-x
 workload:
   rps: [100, 500, 1000]
@@ -28,13 +32,18 @@ pass_thresholds:
   p99_latency_ms: 200
   throughput_rps: 800
 ```
-### 7.4 风险登记表（CSV 头）
-```
+
+## 4. 风险登记表（CSV 头）
+
+```csv
 id,description,category,likelihood,impact,mitigation,owner,status
 ```
-### 7.5 ADR 模板（Markdown）
-```
+
+## 5. ADR 模板（Markdown）
+
+```markdown
 # ADR-NN: <决策标题>
+
 日期：YYYY-MM-DD  | 状态：提议/通过/废弃
 
 ## 背景
@@ -53,7 +62,9 @@ id,description,category,likelihood,impact,mitigation,owner,status
 ## 引用
 - [证据#] ...
 ```
-### 7.6 SDS 目录
+
+## 6. SDS 目录
+
 - 概述与目标（含 SLO/SLI 与成功标准）
 - 架构与部署（Mermaid/PlantUML）
 - 数据流/时序与错误路径
@@ -64,7 +75,7 @@ id,description,category,likelihood,impact,mitigation,owner,status
 - 风险与缓解措施
 - 验收与发布计划
 
-### 7.7 API 文档模板
+## 7. API 文档模板
 
 每个 API 使用独立的接口名称标题，并按以下顺序编写三个章节。保留 `API URI`、`API Request`、`API Response` 及表头 `name | type | desc | example` 的英文名称和顺序；正文、字段说明使用中文。模板中的花括号内容仅用于提示，正式文档须替换为已核实的接口信息，不能留下模板空行或虚构契约。
 
